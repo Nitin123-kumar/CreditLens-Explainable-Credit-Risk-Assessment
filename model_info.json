@@ -1,0 +1,17 @@
+{
+    "model_name": "XGBoost",
+    "model_version": "2.0",
+    "calibration_method": "Isotonic",
+    "threshold": 0.4153543810049693,
+    "evaluation_type": "Separate holdout dataset",
+    "metrics": {
+        "Accuracy": 0.9335448057097542,
+        "Precision": 0.9427230046948357,
+        "Recall": 0.737151248164464,
+        "F1 Score": 0.8273588792748249,
+        "ROC AUC": 0.9479105116982649,
+        "Average Precision": 0.9014654694342517,
+        "Brier Score": 0.05294659412639166,
+        "Log Loss": 0.18706924503261899
+    }
+}
